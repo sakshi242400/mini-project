@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CareerBridge</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            Career<span>Bridge</span>
+        </div>
+
+        <a href="index.html" class="logout">Logout</a>
+    </nav>
+    <main class="dashboard">
+
+        <section class="welcome">
+            <h1>Welcome to CareerBridge!</h1>
+
+            <p>
+                Analyze your curriculum, identify skill gaps
+                and build your career roadmap.
+            </p>
+        </section>
+
+        <section class="features">
+
+            <div class="card">
+                <div class="card-icon">📄</div>
+
+                <h3>Upload Syllabus</h3>
+
+                <p>
+                    Upload your college syllabus to analyze
+                    the subjects and skills you have studied.
+                </p>
+<input 
+    type="file" 
+    id="syllabusFile" 
+    accept=".pdf,.doc,.docx"
+>
+<button onclick="uploadSyllabus()">Upload Syllabus</button>
+
+            </div>
+            
+        <div class="card">
+
+    <div class="card-icon">🎯</div>
+
+    <h3>Select Career</h3>
+
+    <p>
+        Choose your target career role to compare
+        your curriculum with industry requirements.
+    </p>
+
+    <button id="career">Select Career</button>
+
+   <select id="careerDropdown" style="display: none;">
+    <option value="">Choose a career</option>
+    <option value="Software Developer">Software Developer</option>
+    <option value="Data Scientist">Data Scientist</option>
+    <option value="Web Developer">Web Developer</option>
+    <option value="Cyber Security">Cyber Security</option>
+    <option value="AI/ML Engineer">AI/ML Engineer</option>
+</select>
+</div>
+
+<div class="card">
+
+    <div class="card-icon">📊</div>
+
+    <h3>Skill Gap Analysis</h3>
+
+    <p>
+        Find out which skills are covered,
+        need improvement, or are missing.
+    </p>
+
+    <button id="analysisBtn">
+        View Analysis
+    </button>
+
+    <p id="analysisMessage"></p>
+
+</div>
+         
+            
+        </section>
+
+    </main>
+<script src="dashboard.js"></script>
+</body>
+</html>
